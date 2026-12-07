@@ -42,7 +42,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "CarrierBoard:CONN_SD-560020-001_03_MOL"
 				(at 1.016 9.652 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2051,7 +2051,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "CarrierBoard:CONN_SD-560020-001_08_MOL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7337,7 +7337,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_03_MOL"
 			(at 362.204 27.178 0)
 			(hide yes)
 			(show_name no)
@@ -7504,7 +7504,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_03_MOL"
 			(at 331.724 53.848 0)
 			(hide yes)
 			(show_name no)
@@ -7617,7 +7617,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
+		(property "Description" "Resistor, US symbol"
 			(at 90.17 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8076,7 +8076,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_08_MOL"
 			(at 96.52 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -9953,7 +9953,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_08_MOL"
 			(at 96.52 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -10309,7 +10309,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_03_MOL"
 			(at 331.724 27.178 0)
 			(hide yes)
 			(show_name no)
@@ -10905,7 +10905,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_08_MOL"
 			(at 96.52 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -11129,7 +11129,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 83.82 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -12033,7 +12033,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_03_MOL"
 			(at 302.514 27.178 0)
 			(hide yes)
 			(show_name no)
@@ -12278,7 +12278,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_03_MOL"
 			(at 362.204 53.848 0)
 			(hide yes)
 			(show_name no)
@@ -12485,7 +12485,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
+		(property "Description" "Resistor, US symbol"
 			(at 99.06 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -12984,7 +12984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CarrierBoard:ESP32-S3-DEVKITC-1U-N8R8"
+		(property "Footprint" "ESP32-S3-DEVKITC-1U-N8R8:MODULE_ESP32-S3-DEVKITC-1U-N8R8"
 			(at 129.54 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -13365,7 +13365,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±20% 10V Ceramic Capacitor X5R 0603 (1608 Metric)"
+		(property "Description" "Unpolarized capacitor"
 			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13434,7 +13434,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_03_MOL"
 			(at 302.514 53.848 0)
 			(hide yes)
 			(show_name no)
