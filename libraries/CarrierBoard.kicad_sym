@@ -3181,7 +3181,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_03_MOL"
 			(at 1.016 9.652 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5190,7 +5190,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CarrierBoard:CONN_SD-560020-001_08_MOL"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
