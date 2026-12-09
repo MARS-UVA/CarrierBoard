@@ -5641,16 +5641,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 39.37) (xy 363.22 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76e68374-0f2b-45fd-bed6-a606e46179dd")
-	)
-	(wire
-		(pts
 			(xy 208.28 36.83) (xy 210.82 36.83)
 		)
 		(stroke
@@ -6319,16 +6309,6 @@
 		)
 		(uuid "fdf107ee-9a21-476f-b4c2-08af07a8d339")
 	)
-	(label "SPI2_MOSI"
-		(at 259.08 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0112b342-349b-4887-9539-5d8bae6f0d81")
-	)
 	(label "CAN_RX"
 		(at 152.4 68.58 0)
 		(effects
@@ -6339,16 +6319,6 @@
 		)
 		(uuid "04c70a51-23b3-47e2-8e7c-3cb7eaaea0f1")
 	)
-	(label "SPI2_MISO"
-		(at 259.08 46.99 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "07bb4d8b-f701-4a73-99dc-9d1e3dcb8b6b")
-	)
 	(label "STEP_1"
 		(at 96.52 153.67 0)
 		(effects
@@ -6358,16 +6328,6 @@
 			(justify left bottom)
 		)
 		(uuid "1247d8b5-3710-47cc-b6cd-b891f6d96f8f")
-	)
-	(label "MCPWM_5"
-		(at 332.74 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1273e169-5a99-472d-82d3-4035e6fec341")
 	)
 	(label "CAN_N"
 		(at 50.8 114.3 0)
@@ -6419,6 +6379,16 @@
 		)
 		(uuid "1d184c2f-abfe-4e41-be90-eeaf6bec7d8f")
 	)
+	(label "MCPWM_5"
+		(at 363.22 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e0c0b47-5245-4a21-98cc-134f7b7c3774")
+	)
 	(label "SPI2_CS_3"
 		(at 106.68 71.12 180)
 		(effects
@@ -6458,16 +6428,6 @@
 			(justify left bottom)
 		)
 		(uuid "24f726db-7ee1-499b-b1e2-70238fd7c52a")
-	)
-	(label "SPI2_MISO"
-		(at 259.08 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "27de5178-f2fd-4802-b8da-e58216c37a9d")
 	)
 	(label "FAULT"
 		(at 96.52 240.03 0)
@@ -6539,16 +6499,6 @@
 		)
 		(uuid "3abaf712-c529-421a-b294-fb68aa9070b4")
 	)
-	(label "MCPWM_4"
-		(at 303.53 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3f812a5f-42a6-4092-852c-06d5c340648f")
-	)
 	(label "I2C_SDA"
 		(at 208.28 123.19 0)
 		(effects
@@ -6558,6 +6508,16 @@
 			(justify left bottom)
 		)
 		(uuid "427c6ad6-2cca-451b-bdd4-1ed7c22417c1")
+	)
+	(label "SPI2_MISO"
+		(at 259.08 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4502a6e5-64fe-4041-93ae-55f85ca01ba4")
 	)
 	(label "CAN_TX"
 		(at 152.4 71.12 0)
@@ -6610,6 +6570,16 @@
 		(uuid "56e0f26b-4391-4991-b8a0-d6538c9ccb9f")
 	)
 	(label "SPI2_MISO"
+		(at 259.08 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "594fd32c-c1a7-407e-850e-5ae0e5503153")
+	)
+	(label "SPI2_MISO"
 		(at 106.68 83.82 180)
 		(effects
 			(font
@@ -6619,15 +6589,15 @@
 		)
 		(uuid "6229ff01-34bc-48a7-b174-76bae7262d7f")
 	)
-	(label "SPI2_MISO"
-		(at 259.08 78.74 0)
+	(label "MCPWM_3"
+		(at 332.74 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "68082a82-063e-4ef1-80f1-026a3c601302")
+		(uuid "67bc8b1b-ccf4-434f-8c34-701619931f04")
 	)
 	(label "MCPWM_5"
 		(at 106.68 88.9 180)
@@ -6669,16 +6639,6 @@
 		)
 		(uuid "717ac1fd-9bf9-4f4b-aee3-59aa51c8528e")
 	)
-	(label "MCPWM_3"
-		(at 363.22 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "742e186f-7c0e-4799-87e4-7aaeec0069c2")
-	)
 	(label "MCPWM_6"
 		(at 106.68 91.44 180)
 		(effects
@@ -6688,6 +6648,16 @@
 			(justify right bottom)
 		)
 		(uuid "7572d335-35b1-47e3-aa81-de3387d26f8b")
+	)
+	(label "SPI2_MISO"
+		(at 259.08 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c26e380-eb4d-4206-ac32-7489228dcde6")
 	)
 	(label "FAULT"
 		(at 152.4 60.96 0)
@@ -6729,6 +6699,16 @@
 		)
 		(uuid "862a5b6f-31cb-452e-9c34-938db642e709")
 	)
+	(label "MCPWM_2"
+		(at 303.53 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "876a0551-a920-40c8-afb3-62d1f715cdf1")
+	)
 	(label "NSLEEP"
 		(at 96.52 237.49 0)
 		(effects
@@ -6748,6 +6728,16 @@
 			(justify right bottom)
 		)
 		(uuid "8b5ab7cd-d907-4515-8d1f-b60fb8ec1ba1")
+	)
+	(label "SPI2_MOSI"
+		(at 259.08 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8bc22387-ae96-4993-91f5-c046afa87f71")
 	)
 	(label "STEP_1"
 		(at 96.52 229.87 0)
@@ -6798,26 +6788,6 @@
 			(justify left bottom)
 		)
 		(uuid "a87ccab3-fd44-48bb-b914-148de2299ef9")
-	)
-	(label "SPI2_MOSI"
-		(at 259.08 41.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a9c1ca04-68eb-471c-9443-63b50248c943")
-	)
-	(label "SPI2_MOSI"
-		(at 259.08 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "adbd27f3-7df2-4797-9358-cdf4d1af22af")
 	)
 	(label "RESET"
 		(at 96.52 234.95 0)
@@ -6879,16 +6849,6 @@
 		)
 		(uuid "bc784307-6c7f-40f6-896c-0551d3215bb1")
 	)
-	(label "MCPWM_2"
-		(at 332.74 39.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "be396827-fc9c-4f03-a3d5-afca7ce27837")
-	)
 	(label "SPI2_CS_2"
 		(at 259.08 102.87 0)
 		(effects
@@ -6908,6 +6868,16 @@
 			(justify right bottom)
 		)
 		(uuid "c4837a88-54f6-482a-9e27-385bbebb5749")
+	)
+	(label "SPI2_MOSI"
+		(at 259.08 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c50f27cd-228c-4edc-86e4-750faf2fde22")
 	)
 	(label "SPI2_SCK"
 		(at 259.08 44.45 0)
@@ -6939,6 +6909,16 @@
 		)
 		(uuid "ccdfffa8-e253-4ddc-b69c-7dbf97736a6f")
 	)
+	(label "SPI2_MOSI"
+		(at 259.08 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cde38bed-e750-4fea-ac6a-f7cd3bcda19c")
+	)
 	(label "STEP_3"
 		(at 152.4 81.28 0)
 		(effects
@@ -6959,6 +6939,26 @@
 		)
 		(uuid "da2f0295-a832-44fa-b49f-8954b6945d9a")
 	)
+	(label "MCPWM_4"
+		(at 332.74 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db367df9-0632-4e8a-b591-fae841876466")
+	)
+	(label "SPI2_MISO"
+		(at 259.08 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db75f7f2-9937-429f-9716-b5e8cec9d398")
+	)
 	(label "CAN_RX"
 		(at 36.83 43.18 180)
 		(effects
@@ -6970,14 +6970,14 @@
 		(uuid "dcad1498-cf46-41bd-a2d0-16624b8ddbbf")
 	)
 	(label "SPI2_MOSI"
-		(at 259.08 105.41 0)
+		(at 259.08 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "de817a58-2ca5-4226-a902-c4b7f46459c0")
+		(uuid "dde92f44-2dd1-4738-9353-25b9c0e1b5a8")
 	)
 	(label "STEP_1"
 		(at 106.68 93.98 180)
@@ -7018,16 +7018,6 @@
 			(justify left bottom)
 		)
 		(uuid "e6a3e778-86e1-4637-b6fb-fe71445758d4")
-	)
-	(label "SPI2_MISO"
-		(at 259.08 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e80174fc-2c58-482c-a201-af4893b85a8b")
 	)
 	(label "DIR_1"
 		(at 96.52 194.31 0)
@@ -12601,6 +12591,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 90.17 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf5cfd21-fbfe-406d-9d7d-967699864e83")
+		(property "Reference" "#PWR053"
+			(at 90.17 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 90.17 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 90.17 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc1d32b8-7ee4-4662-b711-c3a891114165")
+		)
+		(instances
+			(project "CarrierBoard"
+				(path "/caaf916b-17a0-49cc-ac37-a3c594d52848"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CarrierBoard:5600200620")
 		(at 259.08 36.83 0)
 		(mirror y)
@@ -13486,84 +13554,6 @@
 			(project "CarrierBoard"
 				(path "/caaf916b-17a0-49cc-ac37-a3c594d52848"
 					(reference "J14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 90.17 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ea530d8f-2006-452d-8a8a-ee88fe754ff3")
-		(property "Reference" "#PWR031"
-			(at 90.17 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 90.17 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 90.17 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 90.17 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bd59d0ef-fc01-4764-8d37-f51b730d3173")
-		)
-		(instances
-			(project "CarrierBoard"
-				(path "/caaf916b-17a0-49cc-ac37-a3c594d52848"
-					(reference "#PWR031")
 					(unit 1)
 				)
 			)
