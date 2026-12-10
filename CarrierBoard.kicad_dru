@@ -2,9 +2,6 @@
 (rule "8 mil clearance"
 	(constraint clearance (min 0.2032mm))
 )
-(rule "Minimum connection width 1"
-	(constraint connection_width (min 0.2032mm))
-)
 (rule "Hole to hole distance"
 	(constraint hole_to_hole (min 0.2032mm))
 )
@@ -19,4 +16,7 @@
 (rule "Minimum text height and thickness 1"
 	(constraint text_height (min 0.762mm))
 	(constraint text_thickness (min 0.127mm))
+)
+(rule Regular
+	(constraint connection_width (min 0.2032mm))
 )
